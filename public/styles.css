@@ -1,0 +1,168 @@
+#svg-header{
+    margin-right: 20px;
+    width: 35px;
+    height: auto;
+}
+
+#Blogoo{
+    margin-right: 20px;
+    color: #3B82F6;
+    font-weight: 600;
+    font-size: 1.8rem;
+}
+
+textarea{
+    resize: none;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #0D1117;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #E5E7EB;
+}
+
+.custom-navbar {
+    background-color: #0D1117;
+    border-bottom: 1px solid #1F2937;
+    border-radius: 0.5rem;
+    padding: 1rem 2rem;
+}
+
+.nav-pills .nav-link {
+    color: #E5E7EB;
+    font-weight: 500;
+    margin-left: 0.5rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-pills .nav-link:hover {
+    color: #60A5FA;
+    background-color: transparent;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    border-radius: 0.5rem;
+}
+
+#svg-header {
+    color: #3B82F6;
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+}
+
+.bouton{
+    display: flex;
+    gap: 5px;
+    justify-content: flex-end;
+}
+
+.favorite{
+    color: white;
+}
+
+.title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.ranim{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.uiverse-card {
+    width: 45%;
+    min-height: auto;
+    background: #07182E;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 20px;
+    padding: 1rem;
+    z-index: 0;
+    text-align: left;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
+}
+
+/* Animation de fond */
+.uiverse-card::before {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 130%;
+    background-image: linear-gradient(180deg, rgb(0, 183, 255), rgb(255, 48, 255));
+    animation: rotBGimg 3s linear infinite;
+    z-index: 0;
+    transition: all 0.2s linear;
+}
+
+.uiverse-card::after {
+    content: '';
+    position: absolute;
+    background: #07182E;
+    inset: 5px;
+    border-radius: 15px;
+    z-index: 1;
+}
+
+/* Tous les éléments dans la carte */
+.uiverse-card * {
+    z-index: 2;
+    color: white;
+    margin: 0;
+}
+
+/* Titre */
+.uiverse-card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Paragraphe de contenu */
+.uiverse-card p {
+    font-size: 0.95rem;
+    line-height: 1.4rem;
+    margin-bottom: 0.75rem;
+    text-align: left;
+}
+
+.uiverse-card .card-body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.ranim form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Animation */
+@keyframes rotBGimg {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 992px) {
+    .uiverse-card {
+        width: 90%;
+    }
+}

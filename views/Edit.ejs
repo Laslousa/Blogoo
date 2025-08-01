@@ -1,0 +1,28 @@
+<%- include("partials/header.ejs") %>
+
+
+    <form action="/Edit" method="POST">
+        <div class="container" id="body">
+            <div class="mb-3">
+                <input type="hidden" name="index" value="<%= index %>">
+                <label for="title" class="form-label">Title</label>
+                <input type="text" class="form-control" name="title" required maxlength="50" placeholder="Write the title of your post" value="<%= liste[index].title %>">
+            </div>
+            <div class="mb-3">
+                <label for="content" class="form-label">Content</label>
+                <textarea class="form-control" name="content" rows="15"
+                    placeholder="Write the content of your post"><%= liste[index].content %></textarea>
+            </div>
+            <div class="bouton">
+                <button type="submit" class="btn btn-success" name="action" value="Update">Update</button>
+                <button type="submit" class="btn btn-danger" name="action" value="Cancel">Cancel</button>
+            </div>
+        </div>
+    </form>
+
+
+
+
+    <%- include("partials/footer.ejs") %>
+
+
